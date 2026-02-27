@@ -128,7 +128,7 @@ df.to_csv('Walmart_clean_data.csv', index=False)
 
 ```python
 engine_mysql = create_engine(
-    "mysql+pymysql://root:root@localhost:3306/walmart_db"
+    "mysql+pymysql://user: password@localhost:3306/walmart_db"
 )
 
 try:
